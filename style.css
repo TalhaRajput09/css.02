@@ -1,0 +1,11 @@
+h1 {
+    color: red;
+    background-color:pink
+}
+ ul > li> a{
+         color: green;
+ }
+  section>div {
+    color: gold;
+    background-color: white;
+ }
